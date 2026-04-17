@@ -1,5 +1,3 @@
-# tehillim-pro
-learning Hebrew in Psalms
 import React, { useState, useEffect, useRef } from 'react';
 
 // --- FUNKCJE POMOCNICZE ---
